@@ -18,7 +18,7 @@ First create a JSON file containing the list of the datasets you want to run on 
 ```
 
 **For data:**
-You also have to specify the globalTag and the run range:
+You also have to specify the [globalTag](https://twiki.cern.ch/twiki/bin/view/CMSPublic/SWGuideFrontierConditions) and the [run range](https://twiki.cern.ch/twiki/bin/view/CMS/PdmV2012Analysis):
 ```json
 {
   "/myDataset1": {
@@ -38,6 +38,7 @@ You also have to specify the globalTag and the run range:
 
 ```bash
 configs> cd ..
+```
 
 Create your crab configuration files `.cfg` and submit your jobs by running the following command:
 for MC:
