@@ -2,7 +2,7 @@
 
 Once Pat has been setup, following the instructions [here](https://github.com/IPNL-CMS/PatTopProduction), you can start using the tool as indicated below.
 
-## Specify the datasets to run on
+## Specify the datasets you want to run on
 
 ```bash
 src> cd PatTopProduction/configs
