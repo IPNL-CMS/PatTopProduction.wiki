@@ -46,5 +46,3 @@ createAndRunMCCrab.py --run
 
 for data:
 createAndRunDataCrab.py --run
-
-```
