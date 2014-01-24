@@ -41,8 +41,12 @@ configs> cd ..
 ```
 
 Create your crab configuration files `.cfg` and submit your jobs by running the following command:
-for MC:
+**for MC:**
+```
 createAndRunMCCrab.py --run
+```
 
-for data:
+**for data:**
+```
 createAndRunDataCrab.py --run
+```
