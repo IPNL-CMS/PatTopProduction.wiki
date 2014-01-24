@@ -44,10 +44,10 @@ Create your crab configuration files `.cfg` and submit your jobs by running the 
 
 **for MC:**
 ```
-createAndRunMCCrab.py --run
+./createAndRunMCCrab.py /configs/myMCJSONFile.json --run
 ```
 
 **for data:**
 ```
-createAndRunDataCrab.py --run
+./createAndRunDataCrab.py /configs/myDataJSONFile.json --run
 ```
