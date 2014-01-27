@@ -12,7 +12,9 @@ To setup PatTopProduction for a specific release, follow the setup instructions.
  * CMSSW 5.3.9 patch2 (*cmssw_5_3_9*): [setup instructions] [1]
  * CMSSW 5.3.12 patch3 (SL6) (*cmssw_5_3_12*): **DEPRECATED** [setup instructions] [2]
  * CMSSW 5.3.14 patch2 (SL6) (*cmssw_5_3_14_patch2*): [setup instructions] [3]
+ * CMSSW 6.2.0 patch1 (*master*): **WORK IN PROGRESS* [setup instructions] [4]
 
   [1]: https://github.com/IPNL-CMS/PatTopProduction/blob/cmssw_5_3_9/README
   [2]: https://github.com/IPNL-CMS/PatTopProduction/blob/cmssw_5_3_12/README.md
   [3]: https://github.com/IPNL-CMS/PatTopProduction/blob/cmssw_5_3_14_patch2/README.md
+  [4]: https://github.com/IPNL-CMS/PatTopProduction/blob/master/README.md
