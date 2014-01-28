@@ -43,32 +43,34 @@ configs> cd ..
 Create your crab configuration files `.cfg` and submit your jobs by running the following command:
 
 **for MC:**
-```
-./createAndRunMCCrab.py /configs/myMCJSONFile.json --run
+```bash
+PatTopProduction> ./createAndRunMCCrab.py /configs/myMCJSONFile.json --run
 ```
 
 **for data:**
-```
-./createAndRunDataCrab.py /configs/myDataJSONFile.json --run
+```bash
+PatTopProduction> ./createAndRunDataCrab.py /configs/myDataJSONFile.json --run
 ```
 
 ## Once your crab jobs are done
 
 First, retrieve your jobs:
-```
-crab -get -c myWorkingDir
+```bash
+PatTopProduction> crab -get -c myWorkingDir
 ```
 
 
 Then, publish your datasets:
-```
-crab -publish -c myWorkingDir
+```bash
+PatTopProduction> crab -publish -c myWorkingDir
 ```
 
 ### Especially for MC
 
 You can compute the real number of processed events (which can be different from the number of generated AOD events or the number of events at the end of Pat obtained by the `crab -publish` command) using the following command:
-/gridgroup/cms/<user_name>/bin/crabNumberOfEvents.py myWorkingDir
+```bash
+PatTopProduction> /gridgroup/cms/<user_name>/bin/crabNumberOfEvents.py myWorkingDir
+```
 
 
 ### Especially for data
@@ -76,12 +78,12 @@ You can compute the real number of processed events (which can be different from
 **Luminosity**
 
 You can compute the equivalent luminosity following these [instructions](https://twiki.cern.ch/twiki/bin/viewauth/CMS/LumiCalc). First, you have to generate your `/res/lumiSummary.json` file:
-```
-crab -report -c myWorkingDir
+```bash
+PatTopProduction> crab -report -c myWorkingDir
 ```
 Then compute the luminosity:
-```
-pixelLumiCalc.py -i /<path>/myWorkingDir/res/lumiSummary.json overview
+```bash
+PatTopProduction> pixelLumiCalc.py -i /<path>/myWorkingDir/res/lumiSummary.json overview
 ```
 
 
@@ -100,13 +102,13 @@ _-h, --help show this help message and exit_
 _--output=OUTPUT Save output to file OUTPUT_
 
 For example: 
-```
-mergedJSON.py myWorkingDir1/res/lumiSummary.json myWorkingDir2/res/lumiSummary.json
+```bash
+PatTopProduction> mergedJSON.py myWorkingDir1/res/lumiSummary.json myWorkingDir2/res/lumiSummary.json
 ```
 
 You can then use the merged json file to compute the prescale factor of a certain HLT trigger:
-```
-pixelLumiCalc.py recorded -i mergedLumiSummaryData.json --hltpath "HLT_PFJet200_*"
+```bash
+PatTopProduction> pixelLumiCalc.py recorded -i mergedLumiSummaryData.json --hltpath "HLT_PFJet200_*"
 ```
 
 ***
