@@ -88,6 +88,7 @@ pixelLumiCalc.py -i /<path>/myWorkingDir/res/lumiSummary.json overview
 ***
 
 **Remark**:
+
 Finally, you can merge all the `json` files thus obtained using the `mergeJSON.py` script:
 
 _Usage: mergeJSON.py alpha1.json [alpha2.json:142300-145900]_
@@ -115,7 +116,7 @@ pixelLumiCalc.py recorded -i mergedLumiSummaryData.json --hltpath "HLT_PFJet200_
 You can get the pileup profile from the data PAttuples as follows:
 ```bash
 PatTopProduction> wget https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions12/8TeV/PileUp/
-PatTopProduction> pileupCalc.py -i myWorkingDir1/res/lumiSummary.json --inputLumiJSON pileup_latest.txt --calcMode **true** --minBiasXsec 69400 --maxPileupBin 80 --numPileupBins 80 MyDataPileupHistogram_1.root
+PatTopProduction> pileupCalc.py -i myWorkingDir1/res/lumiSummary.json --inputLumiJSON pileup_latest.txt --calcMode true --minBiasXsec 69400 --maxPileupBin 80 --numPileupBins 80 MyDataPileupHistogram_1.root
 ```
 If you have several datasets, repeat the command for the over working directories and merge all the final histogramms:
 ```bash
