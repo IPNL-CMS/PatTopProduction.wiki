@@ -69,7 +69,8 @@ PatTopProduction> crab -publish -c myWorkingDir
 
 You can compute the real number of processed events (which can be different from the number of generated AOD events or the number of events at the end of Pat obtained by the `crab -publish` command) using the following command:
 ```bash
-PatTopProduction> /gridgroup/cms/<user_name>/bin/crabNumberOfEvents.py myWorkingDir
+PatTopProduction> curl -o crabNumberOfProcessedEvents.py https://raw.github.com/blinkseb/cms-utilities/master/crabNumberOfProcessedEvents.py
+PatTopProduction> crabNumberOfProcessedEvents.py myWorkingDir
 ```
 
 
