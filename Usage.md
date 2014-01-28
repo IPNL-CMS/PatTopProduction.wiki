@@ -107,7 +107,7 @@ For example:
 PatTopProduction> mergedJSON.py myWorkingDir1/res/lumiSummary.json myWorkingDir2/res/lumiSummary.json
 ```
 
-You can then use the merged json file to compute the prescale factor of a given HLT trigger, for example if you are interested in HLT_PFJet200 trigger, type this command:
+You can then use the merged json file to compute the prescale factor of a given HLT trigger. For example, if you are interested in HLT_PFJet200 trigger, execute this command:
 ```bash
 PatTopProduction> pixelLumiCalc.py recorded -i mergedLumiSummaryData.json --hltpath "HLT_PFJet200_*"
 ```
