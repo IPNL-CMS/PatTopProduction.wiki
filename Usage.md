@@ -107,7 +107,7 @@ For example:
 PatTopProduction> mergedJSON.py myWorkingDir1/res/lumiSummary.json myWorkingDir2/res/lumiSummary.json
 ```
 
-You can then use the merged json file to compute the prescale factor of a certain HLT trigger:
+You can then use the merged json file to compute the prescale factor of a given HLT trigger, for example if you are interested in HLT_PFJet200 trigger, type this command:
 ```bash
 PatTopProduction> pixelLumiCalc.py recorded -i mergedLumiSummaryData.json --hltpath "HLT_PFJet200_*"
 ```
@@ -118,7 +118,7 @@ PatTopProduction> pixelLumiCalc.py recorded -i mergedLumiSummaryData.json --hltp
 
 You can get the pileup profile from the data PAttuples as follows:
 ```bash
-PatTopProduction> wget https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions12/8TeV/PileUp/
+PatTopProduction> curl -O https://cms-service-dqm.web.cern.ch/cms-service-dqm/CAF/certification/Collisions12/8TeV/PileUp/pileup_latest.txt  
 PatTopProduction> pileupCalc.py -i myWorkingDir1/res/lumiSummary.json --inputLumiJSON pileup_latest.txt --calcMode true --minBiasXsec 69400 --maxPileupBin 80 --numPileupBins 80 MyDataPileupHistogram_1.root
 ```
 If you have several datasets, repeat the command for the over working directories and merge all the final histogramms:
