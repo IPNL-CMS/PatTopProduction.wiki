@@ -91,8 +91,11 @@ pixelLumiCalc.py -i /<path>/myWorkingDir/res/lumiSummary.json overview
 Finally, you can merge all the `json` files thus obtained using the `mergeJSON.py` script:
 
 _Usage: mergeJSON.py alpha1.json [alpha2.json:142300-145900]_
+
 _Options:_
+
 _-h, --help show this help message and exit_
+
 _--output=OUTPUT Save output to file OUTPUT_
 
 For example: 
