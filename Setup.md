@@ -6,17 +6,37 @@ This repository contains recipes adapted for various CMSSW releases. **Please ma
 
 To setup PatTopProduction for a specific release, follow the setup instructions.
 
-### Supported CMSSW release
+## Instructions
 
- * CMSSW 5.3.5 (*cmssw_5_3_5*): **DEPRECATED**
- * CMSSW 5.3.9 patch2 (*cmssw_5_3_9*): [setup instructions] [1]
- * CMSSW 5.3.12 patch3 (SL6) (*cmssw_5_3_12*): **DEPRECATED** [setup instructions] [2]
- * CMSSW 5.3.14 patch2 (SL6) (*cmssw_5_3_14_patch2*): **DEPRECATED** [setup instructions] [3]
- * CMSSW 5.3.16 patch1 (SL6) (*cmssw_5_3_16_patch1*): [setup instructions] [5]
- * CMSSW 6.2.0 patch1 (*master*): **WORK IN PROGRESS* [setup instructions] [4]
+### Step 1 - Find the correct version for your CMSSW release
 
-  [1]: https://github.com/IPNL-CMS/PatTopProduction/blob/cmssw_5_3_9/README
-  [2]: https://github.com/IPNL-CMS/PatTopProduction/blob/cmssw_5_3_12/README.md
-  [3]: https://github.com/IPNL-CMS/PatTopProduction/blob/cmssw_5_3_14_patch2/README.md
-  [5]: https://github.com/IPNL-CMS/PatTopProduction/blob/cmssw_5_3_16_patch1/README.md
-  [4]: https://github.com/IPNL-CMS/PatTopProduction/blob/master/README.md
+| CMSSW         | Tag         | Instructions |
+| ------------- |-------------|--------------|
+| CMSSW 5.3.18  | 53x-v1.0     | [dependencies][1] - [post-installation][2] |
+
+### Step 2 - Setup dependencies
+
+Follow the *dependencies* instructions indicated in the link in the table corresponding to the version you want to install
+
+### Step 3 - Install the PatTopProduction package
+
+Be sure to be in the `src` directory of the CMSSW release.
+
+    git clone https://github.com/IPNL-CMS/PatTopProduction.git
+    cd PatTopProduction
+    # Find the tag name in the table above
+    git checkout <tag>
+    cd ..
+
+### Step 3 - Post-installation instructions
+
+Follow the *post-installation* instructions indicated in the link in the table corresponding to the version you want to install. If there's no such link, nothing needs to be done.
+
+### Step 5 - Build
+
+In the `src` directory of the CMSSW package, run
+
+    scram b -j8
+
+  [1]: https://github.com/IPNL-CMS/PatTopProduction/blob/53x-v1.0/DEPENDENCIES.md
+  [2]: https://github.com/IPNL-CMS/PatTopProduction/blob/53x-v1.0/POST_INSTALL.md
