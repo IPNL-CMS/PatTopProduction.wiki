@@ -12,7 +12,7 @@ To setup PatTopProduction for a specific release, follow the setup instructions.
 
 | CMSSW         | Tag         | Instructions |
 | ------------- |-------------|--------------|
-| CMSSW 5.3.18  | 53x-v1.0     | [dependencies][1] - [post-installation][2] |
+| CMSSW 5.3.18  | `53x_v1.0`  | [dependencies][1] - [post-installation][2] |
 
 ### Step 2 - Setup dependencies
 
@@ -38,5 +38,5 @@ In the `src` directory of the CMSSW package, run
 
     scram b -j8
 
-  [1]: https://github.com/IPNL-CMS/PatTopProduction/blob/53x-v1.0/DEPENDENCIES.md
-  [2]: https://github.com/IPNL-CMS/PatTopProduction/blob/53x-v1.0/POST_INSTALL.md
+  [1]: https://github.com/IPNL-CMS/PatTopProduction/blob/53x_v1.0/DEPENDENCIES.md
+  [2]: https://github.com/IPNL-CMS/PatTopProduction/blob/53x_v1.0/POST_INSTALL.md
