@@ -14,7 +14,7 @@ To setup PatTopProduction for a specific release, follow the setup instructions.
 | ------------- |-------------|--------------|
 | CMSSW 5.3.18  | `53x_v1.2`  | [dependencies][1] - [post-installation][2] |
 | CMSSW 7.3.5   | `73x_v1.0`  | [dependencies][3] - [post-installation][4] |
-| CMSSW 7.4.4 patch 4   | `74x_v1.1`  | [dependencies][5] - [post-installation][6] |
+| CMSSW 7.4.4 patch 4   | `74x_v1.2`  | [dependencies][5] - [post-installation][6] |
 
 ### Step 2 - Setup dependencies
 
@@ -44,5 +44,5 @@ In the `src` directory of the CMSSW package, run
   [2]: https://github.com/IPNL-CMS/PatTopProduction/blob/53x_v1.2/POST_INSTALL.md
   [3]: https://github.com/IPNL-CMS/PatTopProduction/blob/73x_v1.0/DEPENDENCIES.md
   [4]: https://github.com/IPNL-CMS/PatTopProduction/blob/73x_v1.0/POST_INSTALL.md
-  [5]: https://github.com/IPNL-CMS/PatTopProduction/blob/74x_v1.1/DEPENDENCIES.md
-  [6]: https://github.com/IPNL-CMS/PatTopProduction/blob/74x_v1.1/POST_INSTALL.md
+  [5]: https://github.com/IPNL-CMS/PatTopProduction/blob/74x_v1.2/DEPENDENCIES.md
+  [6]: https://github.com/IPNL-CMS/PatTopProduction/blob/74x_v1.2/POST_INSTALL.md
